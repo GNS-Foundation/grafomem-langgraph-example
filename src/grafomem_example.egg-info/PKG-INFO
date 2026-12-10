@@ -73,8 +73,8 @@ print(receipt.to_json())
 
 *There is no guaranteed, permanent, or non-recoverable deletion anywhere. Honesty is the differentiator.*
 
-## Fair-Source
-The GRAFOMEM runtime that this example depends on is Fair-Source software. This example repository itself is licensed under Apache-2.0.
+## Licence
+The GRAFOMEM runtime that this example depends on is open source under the [MIT licence](https://github.com/GNS-Foundation/grafomem/blob/main/LICENSE). This example repository itself is licensed under Apache-2.0.
 
 ## Fully Offline
 This agent runs fully offline with self-hosted keys — there is no GRAFOMEM Cloud dependency and no external LLM API calls required by default.
